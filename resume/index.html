@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Resume - Harshit V</title>
+  <link rel="icon" href="https://i.postimg.cc/nLZN7KWx/android-chrome-512x512.png" type="image/x-icon">
+  <style>
+    :root {
+      --page-gutter: 24px;
+      /* Google's published-doc viewer renders a fixed-width "page" (~816-824px).
+         Matching that width removes the empty strip on the right. */
+      --frame-max-width: 824px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      height: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: var(--page-gutter);
+      height: 100vh;
+      height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      overflow: hidden;
+      background: #ececec;
+    }
+
+    iframe {
+      display: block;
+      flex: 0 1 auto;
+      width: 100%;
+      max-width: var(--frame-max-width);
+      height: 100%;
+      border: 0;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Tablets and phones: tighten the gutter, keep the document centered. */
+    @media (max-width: 900px) {
+      :root {
+        --page-gutter: 12px;
+      }
+
+      iframe {
+        border-radius: 8px;
+      }
+    }
+
+    /* Phones: small gutter plus safe-area insets for notched screens. */
+    @media (max-width: 640px) {
+      body {
+        padding-left: max(8px, env(safe-area-inset-left));
+        padding-right: max(8px, env(safe-area-inset-right));
+        padding-top: max(8px, env(safe-area-inset-top));
+        padding-bottom: max(8px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+  <iframe src="https://docs.google.com/document/d/e/2PACX-1vQM-FWJP7-SibbQDNey0vAQ9n5lRR65mmQhlH7NyuP6OhSf9Y_w_kklVSlR9QNggQkvQ40LdjFjRPGg/pub?embedded=true" title="Harshit V Resume" loading="lazy"></iframe>
+</body>
+</html>
