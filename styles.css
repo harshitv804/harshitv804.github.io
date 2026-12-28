@@ -73,6 +73,7 @@ h3 {
 
 p {
   margin-bottom: 0.8rem;
+  text-align: justify;
 }
 
 ul {
@@ -324,6 +325,7 @@ section:last-child {
   margin-bottom: 0.25rem;
   font-size: 0.87rem;
   line-height: 1.55;
+  text-align: justify;
 }
 
 .exp-right li:last-child {
@@ -396,6 +398,7 @@ section:last-child {
   color: var(--text-muted);
   font-size: 0.82rem;
   line-height: 1.5;
+  text-align: justify;
 }
 
 .project-more {
