@@ -211,6 +211,7 @@ section:last-child {
 
 .hero-meta span,
 .hero-links a,
+.skills-row span,
 .links-row a {
   display: inline-flex;
   align-items: center;
@@ -248,6 +249,7 @@ section:last-child {
 }
 
 .hero-links a:hover,
+.skills-row span:hover,
 .links-row a:hover {
   border-color: #a8a29e;
   background: #f5f5f4;
@@ -256,6 +258,7 @@ section:last-child {
 }
 
 .hero-links svg,
+.skills-row svg,
 .links-row svg {
   flex-shrink: 0;
   opacity: 0.7;
@@ -263,6 +266,7 @@ section:last-child {
 }
 
 .hero-links a:hover svg,
+.skills-row span:hover svg,
 .links-row a:hover svg {
   opacity: 1;
 }
@@ -416,7 +420,8 @@ section:last-child {
   text-underline-offset: 2px;
 }
 
-/* Links */
+/* Skills & Links */
+.skills-row,
 .links-row {
   display: flex;
   flex-wrap: wrap;
@@ -530,12 +535,14 @@ section:last-child {
 
   .hero-meta,
   .hero-links,
+  .skills-row,
   .links-row {
     gap: 0.45rem;
   }
 
   .hero-meta span,
   .hero-links a,
+  .skills-row span,
   .links-row a {
     min-height: 2.2rem;
     padding: 0.4rem 0.75rem;
@@ -579,6 +586,7 @@ section:last-child {
 
   .hero-meta span,
   .hero-links a,
+  .skills-row span,
   .links-row a {
     font-size: 0.72rem;
   }
