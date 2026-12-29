@@ -6,7 +6,7 @@ Personal portfolio and static site for Harshit V, hosted on GitHub Pages (`https
 
 ```text
 .
-├── index.html                  # Main single-page portfolio (Hero, Experience, Projects, Links)
+├── index.html                  # Main single-page portfolio (Hero, Skills, Experience, Projects, Links)
 ├── styles.css                  # Stylesheet for index.html
 ├── resume/
 │   ├── index.html              # Embedded Google Docs resume viewer (/resume/)
@@ -23,10 +23,10 @@ Personal portfolio and static site for Harshit V, hosted on GitHub Pages (`https
 ## Architecture & Conventions
 
 - **Zero build system**: Every page is plain static HTML + an accompanying `styles.css` in the same directory. Keep all CSS in separate `.css` files rather than inline `<style>` blocks.
-- **Single-page portfolio**: `index.html` is intentionally a single page with anchor navigation (`#about`, `#experience`, `#projects`, `#links`) in a sticky right-hand sidebar (`.side-nav`) that collapses to the top on viewports `<= 640px`.
+- **Single-page portfolio**: `index.html` is intentionally a single page with anchor navigation (`#about`, `#skills`, `#experience`, `#projects`, `#links`, plus `resume/`) in a sticky right-hand sidebar (`.side-nav`) that collapses to the top on viewports `<= 640px`.
 - **External project links**: Project cards and the "View all" / "More projects" links point directly to GitHub (`https://github.com/harshitv804`) rather than separate local project pages.
 - **Live GitHub stars**: A small inline script in `index.html` refreshes `.star-count` values from the public GitHub API (`https://api.github.com/users/harshitv804/repos?per_page=100`), falling back cleanly to the static numbers baked into the HTML.
-- **Resume route**: Resume links on `index.html` point to `resume/`, which embeds the published Google Doc via an `<iframe>`.
+- **Resume route**: Resume links on `index.html` point to `resume/`, which embeds the published Google Doc via an `<iframe>` alongside the shared `.side-nav` menu.
 - **Copy style**: Avoid em dashes (`—`) in page copy.
 
 ## Design Tokens (`styles.css`)
@@ -37,7 +37,7 @@ Personal portfolio and static site for Harshit V, hosted on GitHub Pages (`https
 - Light metadata text: `#a8a29e` (`--text-light`)
 - Borders / hairlines: `#cfcbc5` (`--border`), hover border `#a8a29e`
 - Fonts: `Inter` (`--font-sans`) for body/headings and `JetBrains Mono` (`--font-mono`) for section labels, dates, tags, pills, nav links, and project metadata (loaded via Google Fonts).
-- Icons: Monochrome inline SVGs (`15x15`, `opacity: 0.7`, `1` on hover) used consistently across both `.hero-links` and `#links .links-row`.
+- Icons: Monochrome inline SVGs (`15x15`, `opacity: 0.7`, `1` on hover) used consistently across `.hero-links`, `#skills .skills-row`, and `#links .links-row`.
 
 ## Local Preview & Deployment
 
